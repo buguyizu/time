@@ -3,12 +3,12 @@ import 'package:flutter/gestures.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'dart:math' show cos, pi, sin;
 
-import 'package:flutter_application_1/app.dart';
-import 'package:flutter_application_1/clock_painter.dart';
-import 'package:flutter_application_1/dial_painters.dart';
-import 'package:flutter_application_1/models/clock_calculations.dart';
-import 'package:flutter_application_1/models/clock_models.dart';
-import 'package:flutter_application_1/widgets/dial_geometry.dart';
+import 'package:time/app.dart';
+import 'package:time/clock_painter.dart';
+import 'package:time/dial_painters.dart';
+import 'package:time/models/clock_calculations.dart';
+import 'package:time/models/clock_models.dart';
+import 'package:time/widgets/dial_geometry.dart';
 
 Future<void> pumpClockApp(
   WidgetTester tester, {

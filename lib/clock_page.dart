@@ -1131,11 +1131,11 @@ class _ClockPageState extends State<ClockPage>
                                                       InkWell(
                                                         onTap: () => launchUrl(
                                                           Uri.parse(
-                                                            'https://github.com/buguyizu/flutter_application_1',
+                                                            'https://github.com/buguyizu/time/discussions/',
                                                           ),
                                                         ),
                                                         child: Text(
-                                                          '${_localized('工程目录：', 'Project: ', 'プロジェクト：')}GitHub',
+                                                          '${_localized('讨论：', 'Discussions: ', 'ディスカッション：')}GitHub',
                                                           style: TextStyle(
                                                             color:
                                                                 Theme.of(
